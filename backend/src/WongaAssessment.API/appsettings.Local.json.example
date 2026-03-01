@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=localhost;Database=wonga_assessment;Username=postgres;Password=YOUR_PASSWORD_HERE"
+  }
+}

@@ -1,0 +1,33 @@
+# Build outputs
+bin/
+obj/
+dist/
+out/
+
+# Dependencies
+node_modules/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config (your Postgres password - never commit)
+**/appsettings.Local.json
+
+# Environment
+.env
+.env.local
+*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Test coverage
+coverage/

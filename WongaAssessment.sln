@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{5575986E-0F7A-4B2D-9348-7E11D380BD64}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{D00FEDFE-C2A7-4A27-890E-72E0D26F5BC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WongaAssessment.API", "backend\src\WongaAssessment.API\WongaAssessment.API.csproj", "{9E966C1B-EBAF-498C-8527-8F651B8AC73E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WongaAssessment.Core", "backend\src\WongaAssessment.Core\WongaAssessment.Core.csproj", "{B6F1BE79-02BA-4995-B58C-AA7B2D8BE3D4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WongaAssessment.Infrastructure", "backend\src\WongaAssessment.Infrastructure\WongaAssessment.Infrastructure.csproj", "{999A2FFC-5710-4A23-97D3-C53D541393A7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{D769DAAB-FECC-4F8D-9FE0-67F3AF8D7738}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WongaAssessment.UnitTests", "backend\tests\WongaAssessment.UnitTests\WongaAssessment.UnitTests.csproj", "{BDAA48A0-2461-4AFF-AFE3-B327B3886254}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WongaAssessment.IntegrationTests", "backend\tests\WongaAssessment.IntegrationTests\WongaAssessment.IntegrationTests.csproj", "{1867ABBA-BB14-490B-876B-060343410460}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E966C1B-EBAF-498C-8527-8F651B8AC73E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E966C1B-EBAF-498C-8527-8F651B8AC73E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E966C1B-EBAF-498C-8527-8F651B8AC73E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E966C1B-EBAF-498C-8527-8F651B8AC73E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6F1BE79-02BA-4995-B58C-AA7B2D8BE3D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6F1BE79-02BA-4995-B58C-AA7B2D8BE3D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6F1BE79-02BA-4995-B58C-AA7B2D8BE3D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6F1BE79-02BA-4995-B58C-AA7B2D8BE3D4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{999A2FFC-5710-4A23-97D3-C53D541393A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{999A2FFC-5710-4A23-97D3-C53D541393A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{999A2FFC-5710-4A23-97D3-C53D541393A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{999A2FFC-5710-4A23-97D3-C53D541393A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BDAA48A0-2461-4AFF-AFE3-B327B3886254}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDAA48A0-2461-4AFF-AFE3-B327B3886254}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDAA48A0-2461-4AFF-AFE3-B327B3886254}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDAA48A0-2461-4AFF-AFE3-B327B3886254}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1867ABBA-BB14-490B-876B-060343410460}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1867ABBA-BB14-490B-876B-060343410460}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1867ABBA-BB14-490B-876B-060343410460}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1867ABBA-BB14-490B-876B-060343410460}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D00FEDFE-C2A7-4A27-890E-72E0D26F5BC4} = {5575986E-0F7A-4B2D-9348-7E11D380BD64}
+		{9E966C1B-EBAF-498C-8527-8F651B8AC73E} = {D00FEDFE-C2A7-4A27-890E-72E0D26F5BC4}
+		{B6F1BE79-02BA-4995-B58C-AA7B2D8BE3D4} = {D00FEDFE-C2A7-4A27-890E-72E0D26F5BC4}
+		{999A2FFC-5710-4A23-97D3-C53D541393A7} = {D00FEDFE-C2A7-4A27-890E-72E0D26F5BC4}
+		{D769DAAB-FECC-4F8D-9FE0-67F3AF8D7738} = {5575986E-0F7A-4B2D-9348-7E11D380BD64}
+		{BDAA48A0-2461-4AFF-AFE3-B327B3886254} = {D769DAAB-FECC-4F8D-9FE0-67F3AF8D7738}
+		{1867ABBA-BB14-490B-876B-060343410460} = {D769DAAB-FECC-4F8D-9FE0-67F3AF8D7738}
+	EndGlobalSection
+EndGlobal
